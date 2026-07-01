@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/components/languagechart.tsx","./src/components/sharebutton.tsx","./src/components/statcard.tsx","./src/components/statsdashboard.tsx","./src/components/streakcalendar.tsx","./src/components/wrappedslide.tsx","./src/hooks/usewrapped.ts","./src/pages/home.tsx","./src/pages/wrapped.tsx"],"version":"5.9.3"}

@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  @apply min-h-screen bg-black text-white;
+}
+
+button,
+input {
+  @apply border-slate-600 bg-slate-900 text-white;
+}
+
+input:focus,
+button:focus {
+  @apply outline-none ring-1 ring-slate-500;
+}
